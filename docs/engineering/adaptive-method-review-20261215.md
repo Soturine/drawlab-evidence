@@ -20,3 +20,7 @@ For permitted material changes, inspect actual code, requirements, tests, decisi
 ## Research leads (recheck at adoption)
 - https://sigsim.acm.org/conf/pads/2026/blog/artifact-evaluation/
 - https://scikit-learn.org/stable/common_pitfalls
+
+## Evidence-only contract review (NOT_RUN)
+
+Preserve the frozen ledger, existing verifier and historical protocol. Candidate synthetic receipt refers to an invented run with source SHA, artifact digest and protocol identifier; independently compare expected hash and reference. Missing artifact, modified bytes or incompatible protocol must be distinguished from a verified receipt. Verification proves identity/integrity, not predictive advantage, actual gain or scientific validity. Reconcile DrawLab proposal #3 without editing old results or weakening holdout. If methodology changes require a new protocol version, retain old verification and publish a distinct authorized record. No live experiments or ledger edits. [ACM artifact evaluation](https://sigsim.acm.org/conf/pads/2026/blog/artifact-evaluation/).
